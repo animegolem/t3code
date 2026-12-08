@@ -35,6 +35,7 @@ The fork stays small enough to merge upstream every week or two without dread. E
 - A kanban board, a member list or a graph for waves. Room chat comes first.
 - Owning wave or room state. The wave daemon owns it.
 - A plugin system.
+- An adapter that shows another harness's saved sessions as threads. Asked about for the DeepSeek harness and declined on 2026-12-07: the work outweighs the gain. Upstream reads saved sessions from disk for three agents only, and lists and imports them from an agent that serves its sessions over ACP. A harness that wants its history here serves it that way, on its own side.
 - Sending these changes upstream.
 
 * Domain Model Glossary
